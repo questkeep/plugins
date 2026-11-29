@@ -1,0 +1,12 @@
+[
+  {
+    "version": "0.1.0",
+    "url": "https://github.com/questkeep/plugin-recomplauncher/releases/download/v0.1.0/recomplauncher-0.1.0.zip",
+    "sha256": "072fe0c3c39e0f718a8ff38bb2fb3baedb7d3b01c850a7ba85d9723b52dcb3a5",
+    "size": 173072,
+    "apiVersion": 1,
+    "minApp": "0.8.0",
+    "released": "2026-11-29",
+    "notes": "First release: the recomps installed with RecompLauncher as games, started through RecompLauncher, with art, details, news, achievements, favorites, play time, saved games, and options for recomp names and console categories."
+  }
+]
