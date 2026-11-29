@@ -1,0 +1,12 @@
+[
+  {
+    "version": "0.1.0",
+    "url": "https://github.com/questkeep/plugin-modrinth/releases/download/v0.1.0/modrinth-0.1.0.zip",
+    "sha256": "5659a47955c7544ab1d91ac180318aa6f88b7a81848e40b4f5d58551bfaef1dd",
+    "size": 142304,
+    "apiVersion": 1,
+    "minApp": "0.8.0",
+    "released": "2026-11-29",
+    "notes": "First release: your Modrinth App instances as games, started through the Modrinth App, with playtime, icons, groups as categories, and the modpacks' details, gallery and changelogs from modrinth.com. \"Add game\" offers a new Modrinth instance and modpacks from modrinth.com. Needs Questkeep 0.8.0."
+  }
+]
