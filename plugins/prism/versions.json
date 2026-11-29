@@ -8,5 +8,15 @@
     "minApp": "0.8.0",
     "released": "2026-11-27",
     "notes": "First release: Prism Launcher as a plugin. It lists your Prism Launcher instances with their icons, running time and last-started date, starts them through Prism, and opens Prism from the Open launcher menu, like the Prism store that was built into Questkeep (same store id and game ids, so imported instances keep their running time and settings). The \"New Minecraft instance\" add-game option is not available in the plugin: open Prism and press Ctrl+N. It asks for read-only access to your files and the Windows registry to find Prism, and has no web access."
+  },
+  {
+    "version": "0.2.0",
+    "url": "https://github.com/questkeep/plugin-prism/releases/download/v0.2.0/prism-0.2.0.zip",
+    "sha256": "5ea4d3fdbb956c34d6f59c2394910f8befbc6b0d9e0f9366195b6ef172ada680",
+    "size": 114417,
+    "apiVersion": 1,
+    "minApp": "0.8.0",
+    "released": "2026-11-29",
+    "notes": "New Minecraft instance in the Add game menu opens Prism Launcher and its Add Instance dialog (Ctrl+N is pressed for you on Windows). Needs Questkeep 0.8.0."
   }
 ]
