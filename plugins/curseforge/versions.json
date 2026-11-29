@@ -1,0 +1,12 @@
+[
+  {
+    "version": "0.1.0",
+    "url": "https://github.com/questkeep/plugin-curseforge/releases/download/v0.1.0/curseforge-0.1.0.zip",
+    "sha256": "dcdeb982723d6142f3c8939dc8811e060f9ace0d61258860019b86801b5c22e4",
+    "size": 134715,
+    "apiVersion": 1,
+    "minApp": "0.8.0",
+    "released": "2026-11-29",
+    "notes": "First release: your CurseForge Minecraft instances as games, started through the CurseForge app, with playtime, images, authors and categories. \"Add game\" offers a new CurseForge profile and modpacks from curseforge.com. Needs Questkeep 0.8.0."
+  }
+]

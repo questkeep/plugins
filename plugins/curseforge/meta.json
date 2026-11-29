@@ -1,0 +1,17 @@
+{
+  "id": "curseforge",
+  "name": "CurseForge",
+  "summary": "Lists your CurseForge Minecraft instances (modpacks and custom profiles) as games, with playtime, images and categories.",
+  "description": "Lists your CurseForge Minecraft instances (modpacks and custom profiles), one game per instance, with their icons, authors, categories and running time, and starts them through the CurseForge app.",
+  "author": "Questkeep",
+  "repository": "https://github.com/questkeep/plugin-curseforge",
+  "license": "MIT",
+  "tags": [
+    "minecraft",
+    "launcher",
+    "modpacks"
+  ],
+  "kinds": [
+    "store"
+  ]
+}
