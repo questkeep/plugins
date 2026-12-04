@@ -2,4 +2,4 @@
 # CI uses the same file (jdx/mise-action), so local and CI versions cannot drift.
 # Versions are pinned exactly so every machine and CI run uses the same toolchain; bump them here.
 [tools]
-node = "26.13.1"
+node = "26.14.0"
