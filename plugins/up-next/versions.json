@@ -1,0 +1,12 @@
+[
+  {
+    "version": "0.1.0",
+    "url": "https://github.com/questkeep/plugin-up-next/releases/download/v0.1.0/up-next-0.1.0.zip",
+    "sha256": "181ed1155b0d8d56debf69bedd6000151827486943a5fa29445fa329e32f20cf",
+    "size": 10542,
+    "apiVersion": 1,
+    "minApp": "0.9.0",
+    "released": "2026-12-06",
+    "notes": "First release of Up next."
+  }
+]
