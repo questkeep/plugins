@@ -8,5 +8,15 @@
     "minApp": "0.8.0",
     "released": "2026-11-29",
     "notes": "First release: the recomps installed with RecompLauncher as games, started through RecompLauncher, with art, details, news, achievements, favorites, play time, saved games, and options for recomp names and console categories."
+  },
+  {
+    "version": "0.1.1",
+    "url": "https://github.com/questkeep/plugin-recomplauncher/releases/download/v0.1.1/recomplauncher-0.1.1.zip",
+    "sha256": "d4732943418931647263d783c128adee678a598057a89a0bdffba6322e0c80dd",
+    "size": 173141,
+    "apiVersion": 1,
+    "minApp": "0.8.0",
+    "released": "2026-12-12",
+    "notes": "Declares the image hosts and the app link scheme it uses, so Questkeep keeps loading the art and starting games when it starts checking both."
   }
 ]
