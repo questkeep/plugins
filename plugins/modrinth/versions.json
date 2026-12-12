@@ -8,5 +8,15 @@
     "minApp": "0.8.0",
     "released": "2026-11-29",
     "notes": "First release: your Modrinth App instances as games, started through the Modrinth App, with playtime, icons, groups as categories, and the modpacks' details, gallery and changelogs from modrinth.com. \"Add game\" offers a new Modrinth instance and modpacks from modrinth.com. Needs Questkeep 0.8.0."
+  },
+  {
+    "version": "0.1.1",
+    "url": "https://github.com/questkeep/plugin-modrinth/releases/download/v0.1.1/modrinth-0.1.1.zip",
+    "sha256": "466ca432d0330a1e24d3865317b06cd1e4af0bd398d3706f827b3fdf7d40c9cc",
+    "size": 142408,
+    "apiVersion": 1,
+    "minApp": "0.8.0",
+    "released": "2026-12-12",
+    "notes": "Declares the image hosts and the app link scheme it uses, so Questkeep keeps loading the art and starting games when it starts checking both."
   }
 ]
